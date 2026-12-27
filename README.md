@@ -15,8 +15,6 @@ My most-starred project: a macOS app that keeps your remaining Claude Code, Code
 - **[polyglot](https://github.com/qunqin24/polyglot)** — A self-hosted LLM gateway with bidirectional protocol translation for OpenAI, Anthropic, and Gemini.
 - **[opendock](https://github.com/qunqin24/opendock)** — An OpenCode plugin directory with rankings and daily updates.
 
-Also: [Ink](https://github.com/qunqin24/Ink) for AI image generation and editing · [Prism](https://github.com/qunqin24/Prism) for unified AI access.
-
 ## Tech
 
 TypeScript · React · Next.js · Go · Swift · Rust · Tauri
